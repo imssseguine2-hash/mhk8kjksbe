@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gopiy Blog - Your Hub for Online Gaming Insights</title>
+    <meta name="description" content="Play the latest online games at Gopiy. Enjoy Arcade, Action, Adventure, Shooting, and more for free! Discover tips, strategies, and news." />
+    <meta name="keywords" content="online games, free games, gopiy, gaming blog, arcade, action, adventure, puzzle" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+<script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.17.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a href="index.html" class="logo">Gopiy Blog</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="arcade.html">Arcade</a></li>
+                    <li><a href="action.html">Action</a></li>
+                    <li><a href="adventure.html">Adventure</a></li>
+                    <li><a href="shooting.html">Shooting</a></li>
+                    <li><a href="girl.html">Girl</a></li>
+                    <li><a href="puzzle.html">Puzzle</a></li>
+                    <li><a href="sport.html">Sport</a></li>
+                    <li><a href="horror.html">Horror</a></li>
+                    <li><a href="board.html">Board</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container site-main">
+        <main>
+            <section class="hero-section card">
+                <h1>Welcome to the Gopiy Gaming Universe</h1>
+                <p>Discover a universe of free-to-play online games right here at Gopiy! Whether you're looking for the nostalgic thrill of classic <a href="https://gopiy.com/category/arcade" target="_blank">Arcade</a> games or the heart-pounding excitement of our <a href="https://gopiy.com/category/action" target="_blank">Action</a>-packed titles, we have something for every player. Embark on epic quests in our <a href="https://gopiy.com/category/adventure" target="_blank">Adventure</a> category, or test your precision in high-stakes <a href="https://gopiy.com/category/shooting" target="_blank">Shooting</a> challenges.</p>
+                <p>Our library is constantly expanding. Explore creative and fun <a href="https://gopiy.com/category/girl" target="_blank">Girl</a> games, sharpen your mind with our brain-teasing <a href="https://gopiy.com/category/puzzle" target="_blank">Puzzle</a> collection, or lead your team to victory in the <a href="https://gopiy.com/category/sport" target="_blank">Sport</a> and <a href="https://gopiy.com/category/board" target="_blank">Board</a> game arenas. For those who crave a thrill, the <a href="https://gopiy.com/category/horror" target="_blank">Horror</a> category offers suspenseful experiences. For even more great finds, check out our partners at <a href="https://sites.google.com/view/my-supermarkets/accueil" target="_blank">My Supermarkets</a>. Dive in and start playing today!</p>
+            </section>
+
+            <section id="image-generator-section" class="card">
+                <h2>Create Your Own Game Art</h2>
+                <p>Bring your gaming ideas to life. Describe a scene, character, or item, and let our AI create a unique image for you.</p>
+                <form id="image-generator-form" aria-label="Image generation form">
+                    <input type="text" id="prompt-input" placeholder="e.g., A knight riding a dragon over a cyberpunk city" required aria-label="Image description prompt">
+                    <button type="submit" id="generate-btn">Generate Image</button>
+                </form>
+                <div id="image-container" role="status" aria-live="polite"></div>
+                <div id="loading-spinner" style="display: none;" aria-label="Generating image, please wait"></div>
+                <p id="error-message" style="display: none;" role="alert"></p>
+            </section>
+
+            <section class="articles-section">
+                <h2>Featured Articles</h2>
+                <div class="articles-grid">
+                    <article class="article-card">
+                        <img src="https://placehold.co/600x400/1f2937/38bdf8?text=Arcade" alt="Arcade game concept art">
+                        <h3>Mastering the Classics: A Guide to Arcade Games</h3>
+                        <p>Rediscover the magic of retro gaming. Our guide to <a href="https://gopiy.com/category/arcade" target="_blank">Arcade</a> classics is filled with tips to help you dominate the leaderboards.</p>
+                        <a href="arcade-article.html" class="read-more">Read More &rarr;</a>
+                    </article>
+                    <article class="article-card">
+                        <img src="https://placehold.co/600x400/1f2937/38bdf8?text=Action" alt="Action game concept art">
+                        <h3>Excel in High-Octane Action Games</h3>
+                        <p>Stay ahead of the competition in fast-paced <a href="https://gopiy.com/category/action" target="_blank">Action</a> games. Learn about advanced movement, tactics, and more.</p>
+                        <a href="action-article.html" class="read-more">Read More &rarr;</a>
+                    </article>
+                    <article class="article-card">
+                        <img src="https://placehold.co/600x400/1f2937/38bdf8?text=Adventure" alt="Adventure game concept art">
+                        <h3>Embark on Unforgettable Adventures</h3>
+                        <p>Get the most out of your epic journeys. We explore how to fully immerse yourself in the rich worlds of <a href="https://gopiy.com/category/adventure" target="_blank">Adventure</a> games.</p>
+                        <a href="adventure-article.html" class="read-more">Read More &rarr;</a>
+                    </article>
+                    <article class="article-card">
+                        <img src="https://placehold.co/600x400/1f2937/38bdf8?text=Shooting" alt="Shooting game concept art">
+                        <h3>Sharpen Your Aim: A Shooter's Handbook</h3>
+                        <p>From tactical shooters to battle royales, our guide to <a href="https://gopiy.com/category/shooting" target="_blank">Shooting</a> games will improve your accuracy and strategy.</p>
+                        <a href="shooting-article.html" class="read-more">Read More &rarr;</a>
+                    </article>
+                     <article class="article-card">
+                        <img src="https://placehold.co/600x400/1f2937/38bdf8?text=Girl" alt="Girl game concept art">
+                        <h3>The World of Creative and Fun Girl Games</h3>
+                        <p>Explore a universe of creativity, from fashion design to magical quests in our curated collection of <a href="https://gopiy.com/category/girl" target="_blank">Girl</a> games.</p>
+                        <a href="girl-article.html" class="read-more">Read More &rarr;</a>
+                    </article>
+                     <article class="article-card">
+                        <img src="https://placehold.co/600x400/1f2937/38bdf8?text=Puzzle" alt="Puzzle game concept art">
+                        <h3>Boost Your Brainpower with Puzzle Games</h3>
+                        <p>Challenge your mind and enhance your problem-solving skills with our deep dive into the world of <a href="https://gopiy.com/category/puzzle" target="_blank">Puzzle</a> games.</p>
+                        <a href="puzzle-article.html" class="read-more">Read More &rarr;</a>
+                    </article>
+                </div>
+            </section>
+        </main>
+        <aside class="sidebar">
+            <div class="widget card">
+                <h3>Latest Games</h3>
+                <ul class="widget-list">
+                    <li>Astro Command</li>
+                    <li>Cyber Runner 2088</li>
+                    <li>Chronicles of Eldoria</li>
+                    <li>Deadpoint Arena</li>
+                    <li>Mystic Grove Puzzles</li>
+                </ul>
+            </div>
+            <div class="widget card">
+                <h3>About Gopiy</h3>
+                <p>Gopiy is a premier destination for free-to-play online games. Our mission is to provide an ever-expanding library of high-quality games across all genres, accessible to everyone.</p>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <p>&copy; 2025 Gopiy – All rights reserved.</p>
+        </div>
+    </footer>
+    <script type="module" src="index.tsx"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
